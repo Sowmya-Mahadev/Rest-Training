@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-12T23:46:24 IST" name="Suite" finished-at="2026-04-12T23:46:38 IST" duration-ms="13476">
+    <groups>
+    </groups>
+    <test started-at="2026-04-12T23:46:24 IST" name="Test1" finished-at="2026-04-12T23:46:28 IST" duration-ms="3314">
+      <class name="apiChaining.CreateUser">
+        <test-method signature="createUser(org.testng.ITestContext)[pri:0, instance:apiChaining.CreateUser@33c911a1]" started-at="2026-04-12T23:46:24 IST" name="createUser" finished-at="2026-04-12T23:46:28 IST" duration-ms="3271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@4fb3ee4e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+      </class> <!-- apiChaining.CreateUser -->
+    </test> <!-- Test1 -->
+    <test started-at="2026-04-12T23:46:33 IST" name="Test2" finished-at="2026-04-12T23:46:36 IST" duration-ms="3413">
+      <class name="apiChaining.GetUser">
+        <test-method signature="getUser(org.testng.ITestContext)[pri:0, instance:apiChaining.GetUser@3cc1435c]" started-at="2026-04-12T23:46:33 IST" name="getUser" finished-at="2026-04-12T23:46:36 IST" duration-ms="3408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@391dfe7c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+      </class> <!-- apiChaining.GetUser -->
+    </test> <!-- Test2 -->
+    <test started-at="2026-04-12T23:46:36 IST" name="Test3" finished-at="2026-04-12T23:46:37 IST" duration-ms="823">
+      <class name="apiChaining.UpdateUser">
+        <test-method signature="updateUser(org.testng.ITestContext)[pri:0, instance:apiChaining.UpdateUser@5f16132a]" started-at="2026-04-12T23:46:36 IST" name="updateUser" finished-at="2026-04-12T23:46:37 IST" duration-ms="820" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2e6b379c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+      </class> <!-- apiChaining.UpdateUser -->
+    </test> <!-- Test3 -->
+    <test started-at="2026-04-12T23:46:37 IST" name="Test4" finished-at="2026-04-12T23:46:38 IST" duration-ms="846">
+      <class name="apiChaining.DeleteUser">
+        <test-method signature="deleteUser(org.testng.ITestContext)[pri:0, instance:apiChaining.DeleteUser@5552768b]" started-at="2026-04-12T23:46:37 IST" name="deleteUser" finished-at="2026-04-12T23:46:38 IST" duration-ms="842" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6aed4a23]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- apiChaining.DeleteUser -->
+    </test> <!-- Test4 -->
+  </suite> <!-- Suite -->
+</testng-results>
